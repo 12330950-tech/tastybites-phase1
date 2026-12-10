@@ -8,5 +8,3 @@ export const menuItems = [
   { id: 5, name: 'Chocolate Cake', description: 'Moist chocolate layers topped with rich ganache.', priceCents: 525, category: 'Desserts', image: 'images/cake.jpg' },
   { id: 6, name: 'Fresh Lemonade', description: 'Refreshing lemonade made with freshly squeezed lemons.', priceCents: 299, category: 'Drinks', image: 'images/lemonade.jpg' },
 ];
-
-export const categories = ['All', 'Mains', 'Sides', 'Desserts', 'Drinks'];

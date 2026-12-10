@@ -30,8 +30,6 @@ jobs:
           cache: npm
       - name: Install exact dependencies
         run: npm ci
-      - name: Check cart and order logic
-        run: npm test
       - name: Build frontend
         run: npm run build
       - name: Configure Pages

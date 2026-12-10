@@ -5,7 +5,6 @@ export default function MenuCard({ item, quantity = 0, onAdd }) {
     <article className="dish-card">
       <div className="dish-photo">
         <img src={assetUrl(item.image)} alt={item.name} loading="lazy" width="600" height="440" />
-        <span className="dish-category">{item.category}</span>
         {quantity > 0 && <span className="dish-in-cart">{quantity} in your cart</span>}
       </div>
       <div className="dish-body">

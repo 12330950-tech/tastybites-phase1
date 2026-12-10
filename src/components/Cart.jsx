@@ -3,7 +3,7 @@ import { assetUrl, formatMoney } from '../lib/format';
 import Icon from './Icon';
 
 export default function Cart({ headingRef, onCheckout }) {
-  const { lines, itemCount, totalCents, addItem, decreaseItem, removeItem, clearCart } = useShop();
+  const { lines, itemCount, totalCents, addItem, decreaseItem, removeItem } = useShop();
 
   return (
     <aside className="cart-panel" aria-labelledby="cart-heading">
@@ -22,29 +22,26 @@ export default function Cart({ headingRef, onCheckout }) {
           <p>Add a dish from the menu to start your order.</p>
         </div>
       ) : (
-        <>
-          <ul className="cart-lines">
-            {lines.map((item) => (
-              <li className="cart-line" key={item.id}>
-                <img src={assetUrl(item.image)} alt="" width="60" height="60" />
-                <div className="cart-line-details">
-                  <h3>{item.name}</h3>
-                  <span className="cart-unit-price">{formatMoney(item.priceCents)} each</span>
-                  <div className="cart-line-controls">
-                    <div className="cart-stepper" role="group" aria-label={`Quantity of ${item.name}`}>
-                      <button type="button" aria-label={`Decrease quantity of ${item.name}`} onClick={() => decreaseItem(item.id)}>−</button>
-                      <span>{item.qty}</span>
-                      <button type="button" aria-label={`Increase quantity of ${item.name}`} onClick={() => addItem(item.id)} disabled={item.qty >= 99}>+</button>
-                    </div>
-                    <strong className="cart-line-total">{formatMoney(item.priceCents * item.qty)}</strong>
+        <ul className="cart-lines">
+          {lines.map((item) => (
+            <li className="cart-line" key={item.id}>
+              <img src={assetUrl(item.image)} alt="" width="60" height="60" />
+              <div className="cart-line-details">
+                <h3>{item.name}</h3>
+                <span className="cart-unit-price">{formatMoney(item.priceCents)} each</span>
+                <div className="cart-line-controls">
+                  <div className="cart-stepper" role="group" aria-label={`Quantity of ${item.name}`}>
+                    <button type="button" aria-label={`Decrease quantity of ${item.name}`} onClick={() => decreaseItem(item.id)}>−</button>
+                    <span>{item.qty}</span>
+                    <button type="button" aria-label={`Increase quantity of ${item.name}`} onClick={() => addItem(item.id)} disabled={item.qty >= 99}>+</button>
                   </div>
-                  <button className="cart-remove" type="button" onClick={() => removeItem(item.id)} aria-label={`Remove ${item.name} from cart`}>Remove</button>
+                  <strong className="cart-line-total">{formatMoney(item.priceCents * item.qty)}</strong>
                 </div>
-              </li>
-            ))}
-          </ul>
-          <button type="button" className="cart-clear" onClick={clearCart}>Clear cart</button>
-        </>
+                <button className="cart-remove" type="button" onClick={() => removeItem(item.id)} aria-label={`Remove ${item.name} from cart`}>Remove</button>
+              </div>
+            </li>
+          ))}
+        </ul>
       )}
 
       <div className="cart-summary">

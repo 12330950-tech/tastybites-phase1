@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Link, Route, Routes, useLocation } from 'react-router-dom';
+import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
@@ -37,14 +37,7 @@ export default function App() {
           <Route path="/features" element={<Features />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/menu" element={<Menu />} />
-          <Route path="*" element={
-            <section className="section-shell not-found">
-              <p className="eyebrow">A little detour</p>
-              <h1>This page is not on the menu.</h1>
-              <p>Choose a page above, or head back to our kitchen.</p>
-              <Link className="btn btn-primary" to="/">Back to home</Link>
-            </section>
-          } />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
       <Footer />
