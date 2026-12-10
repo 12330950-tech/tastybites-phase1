@@ -2,6 +2,15 @@
 
 A responsive React restaurant ordering frontend based on the supplied **TastyBites.zip**. The original six dishes, descriptions, prices, food photographs, and warm beige direction are retained. The two-page reference is developed into the five-page frontend required by the assignment.
 
+## Project links
+
+- [Live TastyBites website](https://12330950-tech.github.io/tastybites-phase1/)
+- [GitHub source repository](https://github.com/12330950-tech/tastybites-phase1)
+- [Project report PDF](docs/TastyBites_Phase1_Report.pdf)
+- [First successful build and deployment](https://github.com/12330950-tech/tastybites-phase1/actions/runs/48446094695)
+
+**Group members:** Hadi and Darwish. Their actual contribution details are awaiting confirmation in `docs/CONTRIBUTIONS.md`.
+
 ## Pages and behavior
 
 | Page | Route | Purpose |
@@ -18,12 +27,16 @@ The Menu page includes the cart and tracker; these are views of the same dynamic
 
 ## Run locally
 
-Install Node.js 24 LTS and npm. Open a terminal in this folder (the one containing `package.json`), then run:
+Install Node.js 24 and npm. Clone the published repository and run the application:
 
 ```bash
+git clone https://github.com/12330950-tech/tastybites-phase1.git
+cd tastybites-phase1
 npm ci
 npm run dev
 ```
+
+If the source folder is already downloaded, open a terminal in the folder containing `package.json` and begin with `npm ci`.
 
 Open the local URL printed by Vite, normally `http://localhost:5173`. Use `Ctrl+C` in the terminal to stop it. On a phone connected to the same network, use the Network URL printed by Vite while the computer remains running.
 
@@ -87,35 +100,20 @@ React, React DOM, React Router, Vite and the React Vite plugin are pinned in `pa
 
 ## Git history and GitHub Pages
 
-**Publication status:** the [GitHub repository](https://github.com/12330950-tech/tastybites-phase1) has been created. Source upload and public hosting are pending. The Git bundle contains the actual development checkpoints for this implementation.
+**Publication status:** the source is published on [GitHub](https://github.com/12330950-tech/tastybites-phase1), and the frontend is live on [GitHub Pages](https://12330950-tech.github.io/tastybites-phase1/).
 
-The delivery ZIP includes a `TastyBites_Phase1.bundle` next to this source folder. To retain the supplied history, open a terminal in the ZIP's extracted outer folder and clone the bundle:
+The [first deployment workflow](https://github.com/12330950-tech/tastybites-phase1/actions/runs/48446094695) completed successfully. It installed the locked dependencies, ran the tests, built the frontend, and deployed `dist/`. All five published pages were checked, followed by a complete demo order and refresh-persistence check. The observed results are recorded in `docs/VALIDATION.md`.
 
-```bash
-git clone TastyBites_Phase1.bundle TastyBites_repository
-cd TastyBites_repository
-git remote remove origin
-git log --oneline
-```
+The workflow in `.github/workflows/deploy.yml` runs when changes are pushed to `main` and can also be started manually from GitHub Actions. GitHub Pages is configured to publish through this workflow. Its technical documentation is listed in `docs/REFERENCES.md`.
 
-The empty repository `12330950-tech/tastybites-phase1` is ready. From the cloned project, connect to it and push using an authenticated GitHub session:
-
-```bash
-git remote add origin https://github.com/12330950-tech/tastybites-phase1.git
-git push -u origin main
-```
-
-In GitHub, choose **Settings > Pages > Source > GitHub Actions**. Open **Actions > Build and deploy TastyBites > Run workflow** if the first run happened before Pages was enabled. After a successful run, use the actual URL shown by GitHub Pages. Check each page and place a demo order on that live URL.
-
-The workflow follows the Vite deployment guide and GitHub Pages documentation listed under **Official technical documentation** in `docs/REFERENCES.md`. An Actions file is deployment preparation; the hosted site requirement is fulfilled only after a successful public deployment. A ZIP uploaded through GitHub's website does not retain the bundled commit history.
+The [repository history](https://github.com/12330950-tech/tastybites-phase1/commits/main/) records the actual file uploads and later documentation changes. View the same history locally with `git log --oneline`. Any development bundle supplied in a separate download is a separate history record; it is not needed to clone or run this published repository.
 
 ## Before course submission
 
 1. Review the report at `docs/TastyBites_Phase1_Report.pdf` and the source code.
 2. Review `docs/CONTRIBUTIONS.md`: Hadi and Darwish are listed as group members. Confirm their actual contributions before submission.
-3. Publish the GitHub repository and verify the deployed site.
-4. Record the real repository URL and live URL in `docs/SUBMISSION.md`.
-5. Submit the PDF and GitHub link through Google Classroom as specified in the assignment. No Classroom submission is performed by this package.
+3. Use the verified repository and live website links recorded in `docs/SUBMISSION.md`.
+4. Submit the PDF and GitHub link through Google Classroom as specified in the assignment. No Classroom submission has been performed.
 
 ## Reference and acknowledgments
 
