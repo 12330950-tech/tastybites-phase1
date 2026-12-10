@@ -22,7 +22,7 @@ export default function OrderTracker() {
   return (
     <div className="order-layout">
       <section className="order-progress-panel" aria-labelledby="order-heading">
-        <span className="order-demo-badge"><span aria-hidden="true" />Latest demo order</span>
+        <span className="order-demo-badge"><span aria-hidden="true" />Your demo order</span>
         <h2 id="order-heading">Your meal, step by step.</h2>
         <p className="order-explanation">Explore a sample order journey. The stages below are a demonstration, not live restaurant updates.</p>
         <div className="order-current-status" role="status">Current status: <strong>{ORDER_STAGES[order.status].label}</strong></div>
@@ -59,7 +59,7 @@ export default function OrderTracker() {
           ))}
         </ul>
         <div className="cart-total"><span>Total</span><strong>{formatMoney(order.totalCents)}</strong></div>
-        <p className="order-receipt-note">This is your latest demo order. Placing another order replaces the one shown here. No payment was taken.</p>
+        <p className="order-receipt-note">This practice order is for the current session. No payment was taken.</p>
         <Link className="menu-text-link" to="/menu">Back to the menu <Icon name="arrow-up-right" size={18} /></Link>
       </aside>
     </div>
