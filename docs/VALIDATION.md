@@ -49,7 +49,7 @@ Screenshots in `screenshots/` were captured from this application, not from a de
 | Fresh cart with two Classic Burgers and one Fresh Lemonade | Displayed the expected total of **$20.97**. |
 | Cart refresh | Items, quantities, and total persisted. |
 | Place demo order | Created the order and emptied the cart. |
-| Confirmed > Preparing > On the way > Delivered | All four stages worked; the advance control was disabled at Delivered. |
+| Confirmed > Preparing > On the way > Delivered | All four stages worked; no further advance control is shown at Delivered. |
 | Order refresh | The completed order and its Delivered status persisted. |
 
 The repository records its genuine file-upload and documentation commits. These live checks supplement the broader local checks above; they do not imply that every local edge case was repeated on the hosted site.
