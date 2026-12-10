@@ -17,20 +17,22 @@ This project follows the restaurant theme in the brief: menu display, cart, and 
 | Restaurant ordering theme | Browse food, manage quantities, place a demo order, and follow its local status | Complete menu-to-order interaction |
 | README | Project description, setup steps, and UI screenshots | Root `README.md` |
 | Project report PDF | Title page, abstract, system design, technologies, and key code excerpts | Included project report |
-| Git version control | Actual development commits retained with the project | Git history supplied with the source |
+| Git version control | Actual publication and documentation commits retained in the repository | [GitHub commit history](https://github.com/12330950-tech/tastybites-phase1/commits/main/) |
+| GitHub source repository | Source, assets, and documentation published | [TastyBites repository](https://github.com/12330950-tech/tastybites-phase1) |
+| Frontend hosting | GitHub Pages deployment succeeded and live behavior was checked | [Live website](https://12330950-tech.github.io/tastybites-phase1/) and [successful workflow](https://github.com/12330950-tech/tastybites-phase1/actions/runs/48446094695) |
 
-Implementation and test results must be checked against the final files. This checklist does not itself certify a successful build or deployment.
+The production build and automated tests passed. The deployment workflow completed successfully, and all five live pages plus the demo order flow were verified. `VALIDATION.md` records the local and live checks separately.
 
-## Submission items requiring account or student details
+## Submission status
 
 | Item | Current status | Completion action |
 | --- | --- | --- |
-| GitHub source repository URL | Repository created at `12330950-tech/tastybites-phase1`; source upload pending | Publish the source, assets, and documentation |
-| Live hosted frontend URL | Pending successful hosting | Deploy on GitHub Pages, Vercel, or Netlify and verify the resulting public URL |
+| GitHub source repository URL | Published and accessible | Use [the repository link](https://github.com/12330950-tech/tastybites-phase1) in the course submission |
+| Live hosted frontend URL | Deployed and verified | Use [the live website link](https://12330950-tech.github.io/tastybites-phase1/) for review |
 | Contribution statement | Hadi and Darwish listed; actual contribution details awaiting confirmation | Confirm the work in `docs/CONTRIBUTIONS.md` |
 | Classroom submission | Not submitted | Submit the final PDF and GitHub link through Google Classroom |
 
-Deployment instructions or a workflow prepare the project for hosting; they are not evidence that a live deployment has succeeded. The assignment permits an individual project or a group of no more than two students.
+The [successful deployment run](https://github.com/12330950-tech/tastybites-phase1/actions/runs/48446094695) and verified public website provide the hosting evidence. Actual member contributions and Classroom submission remain to be completed. The assignment permits an individual project or a group of no more than two students.
 
 ## Deliberate Phase 1 boundaries
 
