@@ -1,6 +1,11 @@
 # TastyBites - CSCI426 Phase 1
 
-**Group members:** Hadi and Darwish.
+**Group members:**
+
+| Name | Student ID |
+| --- | --- |
+| Hadi Abdullrahim | 12330950 |
+| Darwish Al Fil | 12131203 |
 
 ## Project description
 
