@@ -7,7 +7,7 @@ export default function Contact() {
       <header className="page-heading">
         <p className="eyebrow">Contact</p>
         <h1>Meet the team.<br /><em>Explore the project.</em></h1>
-        <p className="lead">TastyBites is a CSCI426 frontend project by Hadi and Darwish.</p>
+        <p className="lead">TastyBites is a CSCI426 frontend project by Hadi Abdullrahim and Darwish Al Fil.</p>
       </header>
 
       <div className="contact-layout">
@@ -22,7 +22,7 @@ export default function Contact() {
           <p className="eyebrow">TastyBites</p>
           <h2 id="project-information-title">Project information</h2>
           <dl className="contact-information-list">
-            <div><dt>Group members</dt><dd>Hadi and Darwish</dd></div>
+            <div><dt>Group members</dt><dd>Hadi Abdullrahim - 12330950<br />Darwish Al Fil - 12131203</dd></div>
             <div><dt>Course</dt><dd>CSCI426 - Advanced Web Programming</dd></div>
             <div><dt>Project</dt><dd>Restaurant Ordering Website - Phase 1</dd></div>
             <div>
