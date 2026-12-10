@@ -1,8 +1,9 @@
 # Group contribution statement
 
-Actual work completed by each member is awaiting confirmation.
+## Hadi Abdullrahim - 12330950
 
-| Name | Student ID | Work actually completed |
-| --- | --- | --- |
-| Hadi Abdullrahim | 12330950 | Awaiting confirmation |
-| Darwish Al Fil | 12131203 | Awaiting confirmation |
+Set up the React project and page navigation, developed the Home and Menu interfaces, implemented the cart and demo order-tracking functionality, and handled GitHub publishing and deployment.
+
+## Darwish Al Fil - 12131203
+
+Worked on the About, Features, and Contact pages, reviewed the layout and responsiveness, and helped prepare the report, README, and screenshots.
