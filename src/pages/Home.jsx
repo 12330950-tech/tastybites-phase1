@@ -6,7 +6,7 @@ import { assetUrl, formatMoney } from '../lib/format';
 const values = [
   { image: 'fresh.jpeg', alt: 'A selection of colorful fresh vegetables', icon: 'leaf', title: 'Fresh ingredients', text: 'Colorful produce and simple ingredients are at the heart of our menu.' },
   { image: 'chef.jpeg', alt: 'A chef preparing food in a kitchen', icon: 'chef', title: 'Made with care', text: 'Comforting favorites, thoughtful combinations, and plenty of flavor.' },
-  { image: 'delivery.jpeg', alt: 'Illustration of a food delivery scooter', icon: 'bag', title: 'Easy from the start', text: 'Choose your favorites, build your order, and follow every step.' },
+  { image: 'delivery.jpeg', alt: 'Illustration of a food delivery scooter', icon: 'bag', title: 'Easy from the start', text: 'Choose your favorites, build a cart, and follow a demo order.' },
 ];
 
 export default function Home() {
